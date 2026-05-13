@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+    font-family: Arial, sans-serif;
+}
+
+.ticker-wrap {
+    width: 100%;
+    overflow: hidden;
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.ticker {
+    display: inline-block;
+    white-space: nowrap;
+    color: white;
+    font-size: 42px;
+    padding-left: 100%;
+    animation: ticker 40s linear infinite;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
+@keyframes ticker {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="ticker-wrap">
+<div class="ticker">
+<span class="red">NFL</span> Titans 24 - Colts 17 FINAL &nbsp;&nbsp;&nbsp;
+<span class="red">NCAA</span> Alabama vs Georgia Saturday 7PM &nbsp;&nbsp;&nbsp;
+<span class="red">NASCAR</span> Talladega Sunday 3PM &nbsp;&nbsp;&nbsp;
+<span class="red">MLB</span> Braves 5 - Mets 2 FINAL
+</div>
+</div>
+
+</body>
+</html>
